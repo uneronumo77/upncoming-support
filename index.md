@@ -4,7 +4,7 @@ Up'nComing is a private birthday and event tracker for iOS. If you have a questi
 
 ## Contact
 
-Email us at: **YOUR-EMAIL-HERE@gmail.com**
+Email us at: **uneronumo@gmail.com**
 
 We typically respond within a few business days.
 
